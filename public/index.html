@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Video Auto-Tagger</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Video Auto-Tagger</h1>
+    <p class="subtitle">Upload a video and Cloudinary will detect and tag what's in it.</p>
+
+    <form id="upload-form">
+      <label id="drop-zone" for="file-input">
+        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 16V4m0 0L7 9m5-5l5 5" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span id="drop-zone-text">Drag a video here, or click to choose a file</span>
+        <input id="file-input" type="file" name="video" accept="video/*" hidden />
+      </label>
+
+      <button id="submit-btn" type="submit" disabled>Upload &amp; Tag</button>
+    </form>
+
+    <div id="status" class="status" hidden></div>
+
+    <section id="result" class="result" hidden>
+      <video id="result-video" controls></video>
+      <div>
+        <h2>Tags</h2>
+        <ul id="tag-list" class="tag-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
