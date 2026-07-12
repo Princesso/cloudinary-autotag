@@ -1,0 +1,9 @@
+{
+  "name": "cloudinary-node-uploader",
+  "version": "1.0.0",
+  "private": true,
+  "main": "upload-video.js",
+  "dependencies": {
+    "cloudinary": "^2.5.0"
+  }
+}
